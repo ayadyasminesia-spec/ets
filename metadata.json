@@ -1,0 +1,8 @@
+{
+  "name": "Ets Mazouz - Manager Pro",
+  "description": "Système complet de gestion de stock et facturation pour Ets Mazouz (Pièces de rechange engins et matériel géotechnique).",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

@@ -1,0 +1,82 @@
+{
+  "products": [
+    {
+      "id": "1777884721781",
+      "designation": "coronne T6-101 diamantée sertie",
+      "category": "Géotechnique",
+      "quantity": 20,
+      "unitPriceTTC": 2100
+    },
+    {
+      "id": "1777884785010",
+      "designation": "pompe hydraulique bosch 12v",
+      "category": "hydraulique",
+      "quantity": 50,
+      "unitPriceTTC": 3650
+    }
+  ],
+  "clients": [
+    {
+      "id": "1777884098958",
+      "name": "hichem mazouz",
+      "address": "edimco,Bejaia",
+      "rc": "2121",
+      "nis": "mz5632",
+      "nif": "369"
+    },
+    {
+      "id": "1777884196592",
+      "name": "hemanou mazouz",
+      "address": "Bejaia,Bejaia",
+      "rc": "mazouz555",
+      "nis": "24587th",
+      "nif": "01487"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "1777884225891",
+      "invoiceNumber": "002/2026",
+      "date": "2026-05-04",
+      "clientId": "1777884196592",
+      "items": [
+        {
+          "productId": "1",
+          "designation": "CAROTTIER T6-101 COMPLET LONGUEUR 1.50ML",
+          "quantity": 5,
+          "unitPriceTTC": 280000
+        },
+        {
+          "productId": "1",
+          "designation": "CAROTTIER T6-101 COMPLET LONGUEUR 1.50ML",
+          "quantity": 4,
+          "unitPriceTTC": 280000
+        },
+        {
+          "productId": "4",
+          "designation": "MANCHON T6-101 DIAMANTE SERTI",
+          "quantity": 2,
+          "unitPriceTTC": 85000
+        }
+      ],
+      "totalTTC": 2690000,
+      "paymentMode": "CHEQUE"
+    },
+    {
+      "id": "1777884118010",
+      "invoiceNumber": "001/2026",
+      "date": "2026-05-04",
+      "clientId": "1777884098958",
+      "items": [
+        {
+          "productId": "4",
+          "designation": "MANCHON T6-101 DIAMANTE SERTI",
+          "quantity": 5,
+          "unitPriceTTC": 85000
+        }
+      ],
+      "totalTTC": 425000,
+      "paymentMode": "TRANSFER"
+    }
+  ]
+}

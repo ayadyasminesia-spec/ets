@@ -1,0 +1,28 @@
+{
+  "id": "1777884225891",
+  "invoiceNumber": "002/2026",
+  "date": "2026-05-04",
+  "clientId": "1777884196592",
+  "items": [
+    {
+      "productId": "1",
+      "designation": "CAROTTIER T6-101 COMPLET LONGUEUR 1.50ML",
+      "quantity": 5,
+      "unitPriceTTC": 280000
+    },
+    {
+      "productId": "1",
+      "designation": "CAROTTIER T6-101 COMPLET LONGUEUR 1.50ML",
+      "quantity": 4,
+      "unitPriceTTC": 280000
+    },
+    {
+      "productId": "4",
+      "designation": "MANCHON T6-101 DIAMANTE SERTI",
+      "quantity": 2,
+      "unitPriceTTC": 85000
+    }
+  ],
+  "totalTTC": 2690000,
+  "paymentMode": "CHEQUE"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1777884118010",
+  "invoiceNumber": "001/2026",
+  "date": "2026-05-04",
+  "clientId": "1777884098958",
+  "items": [
+    {
+      "productId": "4",
+      "designation": "MANCHON T6-101 DIAMANTE SERTI",
+      "quantity": 5,
+      "unitPriceTTC": 85000
+    }
+  ],
+  "totalTTC": 425000,
+  "paymentMode": "TRANSFER"
+}

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+}
+
+.no-print {
+  @media print {
+    display: none !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 10mm;
+    size: A4;
+  }
+  
+  body, #root, main {
+    background: white !important;
+    overflow: visible !important;
+    height: auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hide scrollbars and other UI artifacts */
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Ensure the content area doesn't have extra padding/margins from parent components */
+  .p-10, .p-8, .p-6 {
+    @media print {
+      padding: 0 !important;
+    }
+  }
+
+  /* Professional Typography for Print */
+  .print-text-lg { font-size: 1.125rem; }
+  .print-text-xl { font-size: 1.25rem; }
+  
+  /* Force background colors for specific professional elements like table headers */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
